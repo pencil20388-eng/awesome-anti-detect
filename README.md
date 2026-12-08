@@ -43,6 +43,7 @@ Browsers that create isolated profiles with unique fingerprints for each session
 | [Linken Sphere] | Chromium | No | Limited | High-end, advanced config builder |
 | [VMLogin] | Chromium | 3 profiles | ✅ | Cloud profiles, Selenium/Puppeteer support |
 | [BitBrowser] | Chromium | 10 profiles | ✅ | Budget option, RPA support |
+| [Mosaic](https://mosaicbrowser.com/) | Chromium | 3 profiles, no card | ✅ Local REST API + MCP (Pro) | Apple Silicon Mac and Windows 10/11. Profiles, cookies and proxies stay on your computer. Imports GoLogin, Dolphin Anty, AdsPower, Octo Browser and Multilogin exports. Pro is $25/month, not priced per profile. |
 
 ## Browser Fingerprinting
 
