@@ -41,6 +41,7 @@
 | [Kameleo] | Chromium + Firefox + WebKit | 无 | ✅ | 移动端指纹（Android/iOS） |
 | [VMLogin] | Chromium | 3 个配置文件 | ✅ | 云端配置文件 |
 | [BitBrowser] | Chromium | 10 个配置文件 | ✅ | 预算选项，RPA 支持 |
+| [Mosaic](https://mosaicbrowser.com/zh) | Chromium | 3 个配置文件，无需绑卡 | ✅ 本地 REST API + MCP（Pro） | 支持 Apple Silicon Mac 与 Windows 10/11。配置文件、Cookie 和代理都留在你的电脑上。可导入 GoLogin、Dolphin Anty、AdsPower、Octo Browser 和 Multilogin 的导出文件。Pro 每月 $25，不按配置文件数量计价。 |
 
 ## 浏览器指纹技术
 
