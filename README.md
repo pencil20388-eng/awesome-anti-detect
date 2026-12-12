@@ -43,6 +43,7 @@ Browsers that create isolated profiles with unique fingerprints for each session
 | [Linken Sphere] | Chromium | No | Limited | High-end, advanced config builder |
 | [VMLogin] | Chromium | 3 profiles | ✅ | Cloud profiles, Selenium/Puppeteer support |
 | [BitBrowser] | Chromium | 10 profiles | ✅ | Budget option, RPA support |
+| [TabGecko](https://tabgecko.com/) | Chromium + Firefox | 10 profiles | ✅ Local API | Visual workflows, team sharing and browser testing on Windows and macOS |
 
 ## Browser Fingerprinting
 
