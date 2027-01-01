@@ -43,6 +43,7 @@ Browsers that create isolated profiles with unique fingerprints for each session
 | [Linken Sphere] | Chromium | No | Limited | High-end, advanced config builder |
 | [VMLogin] | Chromium | 3 profiles | ✅ | Cloud profiles, Selenium/Puppeteer support |
 | [BitBrowser] | Chromium | 10 profiles | ✅ | Budget option, RPA support |
+| [Driftstack](https://driftstack.io/) | Apple WebKit (iPhone Safari, 17 models) | 7-day trial | ✅ REST API & MCP | Isolated iPhone Safari sessions in the cloud on Windows & Mac, SOCKS5 proxies, Python/TS/Go SDKs & [MCP Docs](https://docs.driftstack.io/mcp/) |
 
 ## Browser Fingerprinting
 

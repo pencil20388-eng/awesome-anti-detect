@@ -41,6 +41,7 @@
 | [Kameleo] | Chromium + Firefox + WebKit | 无 | ✅ | 移动端指纹（Android/iOS） |
 | [VMLogin] | Chromium | 3 个配置文件 | ✅ | 云端配置文件 |
 | [BitBrowser] | Chromium | 10 个配置文件 | ✅ | 预算选项，RPA 支持 |
+| [Driftstack](https://driftstack.io/zh/) | Apple WebKit（17 款 iPhone Safari） | 7 天试用 | ✅ REST API & MCP | Windows/Mac 桌面端运行云端 iPhone Safari 隔离环境，自备 SOCKS5 代理，内置 Python/TS/Go SDK 与托管 MCP |
 
 ## 浏览器指纹技术
 
